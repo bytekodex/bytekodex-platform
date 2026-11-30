@@ -5,6 +5,7 @@ The “Release” workflow takes the notes for a version from its section here, 
 ## 1.0.1
 
 - 🦀 Updated Rust to 1.100.1.
+- ⬆️ Updated allocator-api2 to 0.2.22.
 
 ## 1.0.0
 
