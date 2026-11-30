@@ -2,6 +2,10 @@
 
 The “Release” workflow takes the notes for a version from its section here, unless you type them into its `changelog` field.
 
+## 1.0.1
+
+- 🦀 Updated Rust to 1.100.1.
+
 ## 1.0.0
 
 - 🎉 **The first release.** The platform reads JVM class files on its own, from Java 1.0 up to the frames JDK 28 adds to the StackMapTable, turns them into a token stream, and draws that stream as an indexed PNG. No `javap`, no JDK, no graphics library.
