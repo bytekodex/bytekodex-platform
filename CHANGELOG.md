@@ -2,6 +2,10 @@
 
 The “Release” workflow takes the notes for a version from its section here, unless you type them into its `changelog` field.
 
+## 1.0.2
+
+- ⬆️ Updated logos to 0.16.2 and memchr to 2.8.4.
+
 ## 1.0.1
 
 - 🦀 Updated Rust to 1.100.1.
