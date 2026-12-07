@@ -12,7 +12,7 @@ members = [
 # The version of the last release. release.yml writes the new one into its own build, so a release
 # never waits for a commit that bumps this line.
 [workspace.package]
-version      = "1.0.0"
+version      = "1.0.1"
 edition      = "2024"
 rust-version = "1.90"
 license      = "MIT"
