@@ -173,7 +173,7 @@ fn render(
         Renderer::new(&font, options.size, &bk_theme::DARK).map_err(|e| e.to_string())?;
     if !renderer.is_monospace() {
         eprintln!(
-            "bk: warning — {} is not monospace, columns will drift",
+            "bk: warning: {} is not monospace, columns will drift",
             font_path.display()
         );
     }
