@@ -100,4 +100,4 @@ Class-файлы весят от одного до пятидесяти кило
 - **[Capsa](https://github.com/MairwunNx/Capsa)** — движок Kotlin Multiplatform для экранов из маленьких возможностей.
 - **[WorldAPI](https://github.com/MairwunNx/minecraft-worldapi)** — сервер Minecraft по HTTP, для сайтов, ботов и ИИ-агентов.
 
-> 🫡 Сделал Павел Ерохин (Pavel Erokhin), aka mairwunnx.
+> Сделал Павел Ерохин (Pavel Erokhin), aka mairwunnx.

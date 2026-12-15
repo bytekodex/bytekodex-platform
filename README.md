@@ -100,4 +100,4 @@ Opcode counting uses a plain local counter. An atomic increment per instruction 
 - **[Capsa](https://github.com/MairwunNx/Capsa)** – a Kotlin Multiplatform engine for screens built from small capabilities.
 - **[WorldAPI](https://github.com/MairwunNx/minecraft-worldapi)** – a Minecraft server on HTTP, for sites, bots, and AI agents.
 
-> 🫡 Made by Pavel Erokhin (Павел Ерохин), aka mairwunnx.
+> Made by Pavel Erokhin (Павел Ерохин), aka mairwunnx.
