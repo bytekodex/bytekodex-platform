@@ -1,15 +1,12 @@
-# 🦀 Bytekodex Platform
+# Bytekodex Platform
 
 <p align="center">
   <a href="https://github.com/bytekodex/bytekodex-platform/releases/latest"><img alt="Release" src="https://img.shields.io/github/v/release/bytekodex/bytekodex-platform?label=release"></a>
   <a href="https://github.com/bytekodex/bytekodex-platform/actions/workflows/ci.yml"><img alt="CI" src="https://img.shields.io/github/actions/workflow/status/bytekodex/bytekodex-platform/ci.yml?branch=master&label=ci"></a>
-  <img alt="Rust 1.100" src="https://img.shields.io/badge/Rust-1.100-CE422B?logo=rust&logoColor=white">
-  <img alt="C ABI" src="https://img.shields.io/badge/C%20ABI-v1-555555">
-  <img alt="Linux | macOS | Windows" src="https://img.shields.io/badge/Linux%20%7C%20macOS%20%7C%20Windows-x64%20%7C%20arm64-2F6FEB">
   <a href="LICENSE"><img alt="License" src="https://img.shields.io/github/license/bytekodex/bytekodex-platform"></a>
 </p>
 
-🦀 **Bytekodex Platform** читает скомпилированный байткод и рисует его. Она сама разбирает class-файлы JVM, превращает их в платформенно-независимый поток токенов и рисует этот поток в индексированный PNG. Всё это на Rust за небольшим C ABI. На ней построен [@bytekodex_bot](https://github.com/bytekodex/bytekodex-telegram).
+**Bytekodex Platform** читает скомпилированный байткод и рисует его. Она сама разбирает class-файлы JVM, превращает их в платформенно-независимый поток токенов и рисует этот поток в индексированный PNG. Всё это на Rust за небольшим C ABI. На ней построен [@bytekodex_bot](https://github.com/bytekodex/bytekodex-telegram).
 
 [English version](README.md)
 
