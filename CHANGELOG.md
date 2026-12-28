@@ -5,6 +5,7 @@ The “Release” workflow takes the notes for a version from its section here, 
 ## 1.0.3
 
 - 🦀 Updated Rust to 1.101.0.
+- ⬆️ Updated flate2 to 1.2.0, proc-macro2 to 1.0.113, and syn to 3.0.12.
 
 ## 1.0.2
 
